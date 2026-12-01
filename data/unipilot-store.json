@@ -1,0 +1,589 @@
+{
+  "users": [
+    {
+      "id": "user-student-1",
+      "name": "Aarav Mehta",
+      "role": "student",
+      "department": "B.Tech Computer Science",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "user-faculty-1",
+      "name": "Dr. Elena Vance",
+      "role": "faculty",
+      "department": "Computer Science & Engineering",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "semesters": [
+    {
+      "id": "sem-fall-2026",
+      "user_id": "user-student-1",
+      "name": "Fall 2026 · Semester V",
+      "current_date_iso": "2026-12-01T09:00:00.000Z",
+      "prior_cgpa": 8.15,
+      "prior_credits": 84,
+      "daily_study_minutes": 180,
+      "grade_scale_json": [
+        {
+          "letter": "O",
+          "minPercentage": 90,
+          "points": 10
+        },
+        {
+          "letter": "A+",
+          "minPercentage": 80,
+          "points": 9
+        },
+        {
+          "letter": "A",
+          "minPercentage": 70,
+          "points": 8
+        },
+        {
+          "letter": "B+",
+          "minPercentage": 60,
+          "points": 7
+        },
+        {
+          "letter": "B",
+          "minPercentage": 55,
+          "points": 6
+        },
+        {
+          "letter": "C",
+          "minPercentage": 50,
+          "points": 5
+        },
+        {
+          "letter": "P",
+          "minPercentage": 40,
+          "points": 4
+        },
+        {
+          "letter": "F",
+          "minPercentage": 0,
+          "points": 0
+        }
+      ],
+      "created_at": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-cs301",
+      "semester_id": "sem-fall-2026",
+      "code": "CS301",
+      "name": "Data Structures & Algorithms",
+      "credits": 4,
+      "is_pass_fail": false,
+      "held": 40,
+      "attended": 32,
+      "threshold": 0.75,
+      "mastery": 78,
+      "target_score": 82,
+      "remaining_classes": 14,
+      "next_class_at": "2026-12-01T11:00:00.000Z",
+      "instructor": "Dr. Elena Vance"
+    },
+    {
+      "id": "crs-cs302",
+      "semester_id": "sem-fall-2026",
+      "code": "CS302",
+      "name": "Operating Systems",
+      "credits": 4,
+      "is_pass_fail": false,
+      "held": 40,
+      "attended": 24,
+      "threshold": 0.75,
+      "mastery": 52,
+      "target_score": 75,
+      "remaining_classes": 20,
+      "next_class_at": "2026-12-01T14:00:00.000Z",
+      "instructor": "Dr. Elena Vance"
+    },
+    {
+      "id": "crs-cs305",
+      "semester_id": "sem-fall-2026",
+      "code": "CS305",
+      "name": "Computer Networks",
+      "credits": 3,
+      "is_pass_fail": false,
+      "held": 30,
+      "attended": 22,
+      "threshold": 0.75,
+      "mastery": 65,
+      "target_score": 80,
+      "remaining_classes": 15,
+      "next_class_at": "2026-12-02T09:30:00.000Z",
+      "instructor": "Prof. Marcus Lin"
+    },
+    {
+      "id": "crs-ma204",
+      "semester_id": "sem-fall-2026",
+      "code": "MA204",
+      "name": "Linear Algebra & Probability",
+      "credits": 3,
+      "is_pass_fail": false,
+      "held": 34,
+      "attended": 30,
+      "threshold": 0.75,
+      "mastery": 84,
+      "target_score": 85,
+      "remaining_classes": 12,
+      "next_class_at": "2026-12-02T11:30:00.000Z",
+      "instructor": "Dr. Priya Nair"
+    },
+    {
+      "id": "crs-cs308",
+      "semester_id": "sem-fall-2026",
+      "code": "CS308",
+      "name": "Database Management Systems",
+      "credits": 4,
+      "is_pass_fail": false,
+      "held": 35,
+      "attended": 28,
+      "threshold": 0.75,
+      "mastery": 72,
+      "target_score": 80,
+      "remaining_classes": 14,
+      "next_class_at": "2026-12-02T15:00:00.000Z",
+      "instructor": "Dr. Elena Vance"
+    },
+    {
+      "id": "crs-hs201",
+      "semester_id": "sem-fall-2026",
+      "code": "HS201",
+      "name": "Technical Communication Lab",
+      "credits": 2,
+      "is_pass_fail": true,
+      "held": 20,
+      "attended": 18,
+      "threshold": 0.8,
+      "mastery": 88,
+      "target_score": 75,
+      "remaining_classes": 6,
+      "next_class_at": "2026-12-03T10:00:00.000Z",
+      "instructor": "Prof. Claire Bennett"
+    }
+  ],
+  "attendanceEvents": [
+    {
+      "id": "att-ev-1",
+      "course_id": "crs-cs301",
+      "delta_held": 1,
+      "delta_attended": 1,
+      "note": "Lecture 40: Dynamic Programming on Trees (Demo Log)",
+      "created_at": "2026-11-30T11:00:00.000Z"
+    },
+    {
+      "id": "att-ev-2",
+      "course_id": "crs-cs302",
+      "delta_held": 1,
+      "delta_attended": 0,
+      "note": "Lecture 40: Page Replacement Algorithms (Demo Log)",
+      "created_at": "2026-11-30T14:00:00.000Z"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ass-1",
+      "course_id": "crs-cs301",
+      "title": "Midterm Exam",
+      "max_score": 100,
+      "weight": 0.35,
+      "actual_score": 81,
+      "predicted_score": null,
+      "due_at": "2026-10-18T10:00:00.000Z"
+    },
+    {
+      "id": "ass-2",
+      "course_id": "crs-cs301",
+      "title": "Lab Problem Sets",
+      "max_score": 50,
+      "weight": 0.25,
+      "actual_score": 43,
+      "predicted_score": null,
+      "due_at": "2026-11-20T18:00:00.000Z"
+    },
+    {
+      "id": "ass-3",
+      "course_id": "crs-cs301",
+      "title": "End-Sem Final Exam",
+      "max_score": 100,
+      "weight": 0.4,
+      "actual_score": null,
+      "predicted_score": 82,
+      "due_at": "2026-12-14T09:00:00.000Z"
+    },
+    {
+      "id": "ass-4",
+      "course_id": "crs-cs302",
+      "title": "Midterm Exam",
+      "max_score": 100,
+      "weight": 0.4,
+      "actual_score": 64,
+      "predicted_score": null,
+      "due_at": "2026-10-20T10:00:00.000Z"
+    },
+    {
+      "id": "ass-5",
+      "course_id": "crs-cs302",
+      "title": "Kernel Scheduler Project",
+      "max_score": 100,
+      "weight": 0.2,
+      "actual_score": null,
+      "predicted_score": 76,
+      "due_at": "2026-12-04T23:59:00.000Z"
+    },
+    {
+      "id": "ass-6",
+      "course_id": "crs-cs302",
+      "title": "End-Sem Final Exam",
+      "max_score": 100,
+      "weight": 0.4,
+      "actual_score": null,
+      "predicted_score": 72,
+      "due_at": "2026-12-16T09:00:00.000Z"
+    },
+    {
+      "id": "ass-7",
+      "course_id": "crs-cs305",
+      "title": "Midterm Exam",
+      "max_score": 100,
+      "weight": 0.4,
+      "actual_score": 75,
+      "predicted_score": null,
+      "due_at": "2026-10-22T10:00:00.000Z"
+    },
+    {
+      "id": "ass-8",
+      "course_id": "crs-cs305",
+      "title": "TCP Congestion Lab + Final",
+      "max_score": 100,
+      "weight": 0.6,
+      "actual_score": null,
+      "predicted_score": 80,
+      "due_at": "2026-12-12T09:00:00.000Z"
+    },
+    {
+      "id": "ass-9",
+      "course_id": "crs-ma204",
+      "title": "Quiz 1 & Midterm",
+      "max_score": 100,
+      "weight": 0.5,
+      "actual_score": 88,
+      "predicted_score": null,
+      "due_at": "2026-10-25T10:00:00.000Z"
+    },
+    {
+      "id": "ass-10",
+      "course_id": "crs-ma204",
+      "title": "End-Sem Final Exam",
+      "max_score": 100,
+      "weight": 0.5,
+      "actual_score": null,
+      "predicted_score": 86,
+      "due_at": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "id": "ass-11",
+      "course_id": "crs-cs308",
+      "title": "SQL & Normalization Midterm",
+      "max_score": 100,
+      "weight": 0.4,
+      "actual_score": 79,
+      "predicted_score": null,
+      "due_at": "2026-10-28T10:00:00.000Z"
+    },
+    {
+      "id": "ass-12",
+      "course_id": "crs-cs308",
+      "title": "Indexing Project + Final",
+      "max_score": 100,
+      "weight": 0.6,
+      "actual_score": null,
+      "predicted_score": 81,
+      "due_at": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "id": "ass-13",
+      "course_id": "crs-hs201",
+      "title": "Technical Whitepaper Portfolio",
+      "max_score": 100,
+      "weight": 1,
+      "actual_score": 87,
+      "predicted_score": null,
+      "due_at": "2026-11-28T17:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "tsk-1",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs302",
+      "title": "OS Memory Paging Worksheet (Overdue)",
+      "description": "Complete multi-level page table exercises 1–6 before lab checkoff.",
+      "due_at": "2026-11-30T23:59:00.000Z",
+      "estimated_minutes": 90,
+      "remaining_minutes": 90,
+      "importance": 5,
+      "status": "todo",
+      "source": "faculty",
+      "created_at": "2026-11-24T10:00:00.000Z"
+    },
+    {
+      "id": "tsk-2",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs302",
+      "title": "Kernel Scheduler Simulation Lab",
+      "description": "Implement MLFQ scheduler and verify turnaround time benchmarks.",
+      "due_at": "2026-12-03T23:59:00.000Z",
+      "estimated_minutes": 150,
+      "remaining_minutes": 150,
+      "importance": 5,
+      "status": "in_progress",
+      "source": "faculty",
+      "created_at": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "id": "tsk-3",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs305",
+      "title": "TCP Congestion Control Packet Trace",
+      "description": "Analyze Wireshark captures for Reno vs CUBIC slow-start.",
+      "due_at": "2026-12-04T20:00:00.000Z",
+      "estimated_minutes": 100,
+      "remaining_minutes": 100,
+      "importance": 4,
+      "status": "todo",
+      "source": "personal",
+      "created_at": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "id": "tsk-4",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs301",
+      "title": "Graph Shortest Path Revision Set",
+      "description": "Practice Dijkstra, Bellman-Ford, and negative cycle proofs.",
+      "due_at": "2026-12-06T18:00:00.000Z",
+      "estimated_minutes": 120,
+      "remaining_minutes": 80,
+      "importance": 4,
+      "status": "in_progress",
+      "source": "personal",
+      "created_at": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "id": "tsk-5",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs308",
+      "title": "B+ Tree & Query Plan Optimization",
+      "description": "Prepare join order cost tables for DBMS seminar.",
+      "due_at": "2026-12-08T23:59:00.000Z",
+      "estimated_minutes": 90,
+      "remaining_minutes": 90,
+      "importance": 3,
+      "status": "todo",
+      "source": "faculty",
+      "created_at": "2026-11-29T10:00:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses-1",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "task_id": "tsk-4",
+      "start_at": "2026-11-30T17:00:00.000Z",
+      "end_at": "2026-11-30T17:40:00.000Z",
+      "status": "completed",
+      "pinned": false,
+      "late_warning": false
+    },
+    {
+      "id": "ses-2",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "task_id": "tsk-1",
+      "start_at": "2026-12-01T16:30:00.000Z",
+      "end_at": "2026-12-01T17:20:00.000Z",
+      "status": "scheduled",
+      "pinned": true,
+      "late_warning": true
+    },
+    {
+      "id": "ses-3",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "task_id": "tsk-2",
+      "start_at": "2026-12-01T17:30:00.000Z",
+      "end_at": "2026-12-01T18:20:00.000Z",
+      "status": "scheduled",
+      "pinned": false,
+      "late_warning": false
+    },
+    {
+      "id": "ses-4",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "task_id": "tsk-3",
+      "start_at": "2026-12-02T16:30:00.000Z",
+      "end_at": "2026-12-02T17:20:00.000Z",
+      "status": "scheduled",
+      "pinned": false,
+      "late_warning": false
+    },
+    {
+      "id": "ses-5",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "task_id": "tsk-2",
+      "start_at": "2026-12-02T17:30:00.000Z",
+      "end_at": "2026-12-02T18:20:00.000Z",
+      "status": "scheduled",
+      "pinned": false,
+      "late_warning": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs301",
+      "title": "MIT OCW 6.006 Algorithms Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "type": "notes",
+      "description": "Sample reference notes covering graph traversal, shortest paths, and DP.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "res-2",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs302",
+      "title": "Operating Systems: Three Easy Pieces (OSTEP)",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+      "type": "documentation",
+      "description": "Open textbook chapters on CPU scheduling, virtual memory, and paging.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "res-3",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs305",
+      "title": "Beej Guide to Network Concepts",
+      "url": "https://beej.us/guide/bgnet/",
+      "type": "documentation",
+      "description": "Sample socket programming and TCP state machine reference.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "res-4",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-ma204",
+      "title": "3Blue1Brown Essence of Linear Algebra",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "type": "video",
+      "description": "Visual intuition for eigenvalues, matrix transformations, and vector spaces.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "res-5",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs308",
+      "title": "PostgreSQL Query Planner & Indexing Docs",
+      "url": "https://www.postgresql.org/docs/current/indexes.html",
+      "type": "documentation",
+      "description": "Official reference on B-tree indexes and query execution plans.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "res-6",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs301",
+      "title": "CSES Problem Set — Graph Algorithms",
+      "url": "https://cses.fi/problemset/",
+      "type": "practice",
+      "description": "Curated competitive programming practice problems for exam prep.",
+      "created_at": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "user_id": "user-student-1",
+      "resource_id": "res-1"
+    },
+    {
+      "user_id": "user-student-1",
+      "resource_id": "res-2"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tkt-1",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs302",
+      "title": "Medical leave condensation request for Week 6 OS labs",
+      "description": "Submitted infirmary slip for Oct 14–16 absences; requesting review of whether makeup lab counts toward threshold.",
+      "category": "attendance",
+      "status": "in_progress",
+      "reply": "Lab coordinator verified slip; attend Friday makeup session to log credit.",
+      "updated_at": "2026-11-29T15:20:00.000Z",
+      "created_at": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "id": "tkt-2",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs301",
+      "title": "Clarification on Midterm Q4 rubric",
+      "description": "Would like to check partial credit breakdown for Dijkstra complexity proof.",
+      "category": "grading",
+      "status": "open",
+      "reply": "",
+      "updated_at": "2026-11-30T10:15:00.000Z",
+      "created_at": "2026-11-30T10:15:00.000Z"
+    },
+    {
+      "id": "tkt-3",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "course_id": "crs-cs308",
+      "title": "B+ Tree starter dataset schema clarification",
+      "description": "Confirming whether composite index benchmark uses 100k or 500k rows.",
+      "category": "assignment",
+      "status": "resolved",
+      "reply": "Use the 100k row fixture in the repo; 500k is optional bonus.",
+      "updated_at": "2026-11-27T16:45:00.000Z",
+      "created_at": "2026-11-26T09:10:00.000Z"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scn-demo-1",
+      "user_id": "user-student-1",
+      "semester_id": "sem-fall-2026",
+      "name": "Recover OS + Ace CS301 Final",
+      "payload_json": {
+        "courseDeltas": {
+          "crs-cs302": {
+            "addAttend": 15,
+            "addMiss": 0
+          }
+        },
+        "assessmentPredictions": {
+          "ass-3": 92,
+          "ass-6": 82
+        },
+        "dailyStudyMinutes": 210
+      },
+      "created_at": "2026-12-01T09:00:00.000Z"
+    }
+  ]
+}

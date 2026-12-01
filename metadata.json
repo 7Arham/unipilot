@@ -1,0 +1,6 @@
+{
+  "name": "UniPilot",
+  "description": "Academic intelligence platform with Digital Twin what-if simulation, attendance recovery, credit-weighted Grade Lab, and adaptive study planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
