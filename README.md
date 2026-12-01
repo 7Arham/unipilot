@@ -122,3 +122,29 @@ Imports are validated atomically on both client preview and server: duplicate co
 - Demo data is fictional and designed to demonstrate mixed attendance, grading, and deadline scenarios.
 - Role switching in **Faculty Bridge** is a simulated demo workflow and not a replacement for institutional SSO or production authentication.
 - Calculations reflect user-configured thresholds and grading scales and do not constitute official university grade guarantees.
+
+---
+
+## Prompts Used to Create This Project
+
+Below are the prompts and requirements provided during the creation of UniPilot:
+
+1. **Initial Specification & PRD Prompt**:
+   > *"Follow all the instructions of PRD and build accordingly, the complete project, in a format that it wont take any extra prompts or effort to do anything else. Also use Supabase for database instead of SQL Lite."*
+   - Paired with the attached **UniPilot PRD (`UniPilot_PRD_1__a3257911.md`)** specifying the Academic Digital Twin, Attendance Intelligence, Grade Lab, Adaptive Study Planner, Assignments, Faculty Bridge, Resources, Semester Setup/CSV Import, UI/UX tokens, and mathematical acceptance tests.
+
+2. **Clarifying Configuration Decisions**:
+   - **Database Persistence**: *"Supabase with local fallback until keys added"*
+   - **Feature Scope**: *"Full P0 and P1 scope"*
+   - **Default Grading Scale**: *"10-point CGPA scale matching PRD tests"*
+
+3. **Execution & Packaging Prompt**:
+   > *"proceed with the implementation and give the complete zip file of the project"*
+
+4. **Presentation, Documentation & Environment Follow-Ups**:
+   > *"tell me what each of that tb does for brief presentation"*
+   > *"create a professional read me file for this(kudos the project was good)"*
+   > *"how do download this zip file"*
+   > *"int the code, where are theACTUAL ENV FILE AND KEYS"*
+   > *"Update the readme file by including the prompts I used to create this project"*
+
